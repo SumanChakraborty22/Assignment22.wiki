@@ -1,6 +1,5 @@
-# Software Installation Guide
 
-## Introduction
+# Introduction
 This guide provides detailed instructions for installing the XYZ software application on a Windows operating system.
 
 ## Prerequisites
